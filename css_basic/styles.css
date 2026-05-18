@@ -28,3 +28,78 @@ body {
     display: flex;
     flex-direction: column;
 }
+
+
+/* Custom styles */
+
+body {
+    background-color: #f0f4f8;
+}
+
+header {
+    background-color: #1a1a2e;
+    border-bottom-color: #e94560;
+}
+
+header a {
+    color: #e0e0e0;
+}
+
+header li.logo {
+    color: #e94560;
+}
+
+h1 {
+    color: #1a1a2e;
+    border-bottom: 3px solid #e94560;
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: #16213e;
+    border-left: 4px solid #e94560;
+    padding-left: 12px;
+}
+
+h3 {
+    color: #e94560;
+}
+
+article {
+    background-color: #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+}
+
+article p {
+    line-height: 1.75;
+}
+
+article img {
+    margin-top: 20px;
+    border-radius: 6px;
+    border: 2px solid #e94560;
+}
+
+aside {
+    background-color: #1a1a2e;
+}
+
+aside p {
+    background: #16213e;
+    border-color: #e94560;
+    color: #e0e0e0;
+}
+
+footer {
+    background-color: #1a1a2e;
+    border-top-color: #e94560;
+}
+
+footer p {
+    color: #e0e0e0;
+}
+
+footer a {
+    color: #e94560;
+}
